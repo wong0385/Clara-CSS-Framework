@@ -1,0 +1,16 @@
+{
+  "name": "clara",
+  "version": "1.0.0",
+  "description": "A clean, modern CSS framework",
+  "main": "index.js",
+  "scripts": {
+    "sass:watch": "sass --watch src/clara.scss css/clara.css",
+    "sass:build": "sass --watch src/clara.scss css/clara.css --style=compressed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}
