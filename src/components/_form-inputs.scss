@@ -1,0 +1,79 @@
+@use '../variables/colors' as colors;
+@use '../variables/spacing' as spacing;
+@use '../variables/border' as border;
+@use '../variables/typography' as typography;
+@use '../variables/sizing' as sizing;
+
+// Base form styles
+form {
+  margin: spacing.$spacing-lg 0;
+}
+
+// Form groups for organizing form elements
+.form-group {
+  margin-bottom: spacing.$spacing-lg;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Labels
+label {
+  display: block;
+  margin-bottom: spacing.$spacing-sm;
+  font-family: typography.$font-family-base;
+  font-size: sizing.$font-size-md;
+  font-weight: typography.$font-weight-bold;
+  color: colors.$dark-color;
+  line-height: typography.$line-height-base;
+}
+
+// Base input styles
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+  width: 100%;
+  padding: spacing.$spacing-md spacing.$spacing-lg;
+  font-family: typography.$font-family-base;
+  font-size: sizing.$font-size-base;
+  line-height: typography.$line-height-base;
+  color: colors.$text-color;
+  background-color: colors.$background-color;
+  border: border.$border-width solid colors.$border-color;
+  border-radius: border.$border-radius-sm;
+
+  &:focus {
+    outline: none;
+    border-color: colors.$primary-color;
+    box-shadow: 0 0 0 3px rgba(colors.$primary-color, 0.1);
+  }
+
+  &:hover:not(:disabled):not(:focus) {
+    border-color: colors.$dark-color;
+  }
+
+  &:disabled {
+    background-color: colors.$light-color;
+    color: colors.$border-color;
+    opacity: 0.6;
+  }
+
+  &::placeholder {
+    color: colors.$border-color;
+    opacity: 0.7;
+  }
+}
+
+// Textarea specific
+textarea {
+  min-height: 120px;
+}
+
+// Select specific
+select {
+  appearance: none;
+  padding-right: spacing.$spacing-2xl;
+}
