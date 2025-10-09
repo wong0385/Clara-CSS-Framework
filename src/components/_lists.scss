@@ -5,7 +5,7 @@
 @use '../variables/sizing' as sizing;
 
 // ul style
-.ul {
+ul {
   margin: spacing.$spacing-lg 0;
   padding-left: spacing.$spacing-lg;
   font-family: typography.$font-family-base;
@@ -16,7 +16,7 @@
 }
 
 // ol styles
-.ol {
+ol {
   margin: spacing.$spacing-lg 0;
   padding-left: spacing.$spacing-lg;
   font-family: typography.$font-family-base;

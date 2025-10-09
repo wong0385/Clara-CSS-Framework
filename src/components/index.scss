@@ -1,4 +1,4 @@
-@forward 'components/tables';
-@forward 'components/blockquotes';
-@forward 'components/lists';
-@forward 'components/buttons'
+@forward './table';
+@forward './blockquote';
+@forward './lists';
+@forward './buttons';

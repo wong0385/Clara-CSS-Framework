@@ -6,7 +6,7 @@
 
 // base button styles
 button,
-.button {
+.btn {
   display: inline-block;
   margin: spacing.$spacing-sm;
   padding: spacing.$spacing-md spacing.$spacing-xl;
@@ -48,7 +48,7 @@ button,
 }
 
 // secondary button style
-.button-secondary {
+.btn-secondary {
   background-color: colors.$background-color;
   color: colors.$primary-color;
   border-color: colors.$primary-color;
@@ -60,7 +60,7 @@ button,
 }
 
 // outlined button
-.button-outline {
+.btn-outline {
   background-color: transparent;
   color: colors.$primary-color;
   border-color: colors.$primary-color;
@@ -72,23 +72,23 @@ button,
 }
 
 // button in different size
-.button-lg {
+.btn-lg {
   padding: spacing.$spacing-lg spacing.$spacing-2xl;
   font-size: sizing.$font-size-lg;
 }
 
-.button-md {
+.btn-md {
   padding: spacing.$spacing-lg spacing.$spacing-lg;
   font-size: sizing.$font-size-md;
 }
 
-.button-sm {
+.btn-sm {
   padding: spacing.$spacing-sm spacing.$spacing-md;
   font-size: sizing.$font-size-sm;
 }
 
 // full width button
-.button-block {
+.btn-block {
   display: block;
   width: 100%;
   margin-left: 0;
