@@ -1,7 +1,6 @@
 @use 'sass:map';
 @use '../variables' as var;
 
-// Border utilities
 .border { 
   border: var.$border-width solid var.$border-color; 
 }
@@ -12,18 +11,18 @@
 .border-b { border-bottom: var.$border-width solid var.$border-color; }
 .border-l { border-left: var.$border-width solid var.$border-color; }
 
-// Border width utilities
+// border width
 .border-thin { border-width: var.$border-width-thin; }
 .border-thick { border-width: var.$border-width-thick; }
 
-// Border color utilities
+// border color
 @each $name, $color in var.$colors {
   .border-#{$name} {
     border-color: $color;
   }
 }
 
-// Border radius utilities
+// border radius
 .rounded-none { border-radius: var.$border-radius-none; }
 .rounded-sm { border-radius: var.$border-radius-sm; }
 .rounded { border-radius: var.$border-radius; }
