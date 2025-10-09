@@ -11,15 +11,15 @@ Installation:
 
 Usage:
 Link the stylesheet in your HTML <head> section
-<!-- <link rel="stylesheet" href="./css/clara.css"> -->
+<link rel="stylesheet" href="./css/clara.css">
 
 Customization instructions:
 1. Navigate to src/customization/index.scss
 2. Add your custom styles or override existing variables
-3. Rebuild the CSS by typing the following comment in terminal: <!-- npm run sass:build -->
+3. Rebuild the CSS by typing the following comment in terminal: npm run sass:build
 
 Development:
-For active development with automatic recompilation, type the following comment in terminal: <!-- npm run sass:watch -->
+For active development with automatic recompilation, type the following comment in terminal: npm run sass:watch
 This will watch for changes in your .scss files and automatically rebuild clara.css.
 
 Authors
