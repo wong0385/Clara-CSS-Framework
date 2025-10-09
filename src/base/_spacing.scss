@@ -1,9 +1,9 @@
 @use 'sass:map';
 @use '../variables' as var;
 
-// Generate margin and padding utility classes
+// margin and padding utility classes
 @each $name, $value in var.$spacing-values {
-  // Margin utilities
+  // margin
   .m-#{$name} { margin: $value; }
   .mt-#{$name} { margin-top: $value; }
   .mr-#{$name} { margin-right: $value; }
@@ -18,7 +18,7 @@
     margin-bottom: $value; 
   }
   
-  // Padding utilities
+  // padding
   .p-#{$name} { padding: $value; }
   .pt-#{$name} { padding-top: $value; }
   .pr-#{$name} { padding-right: $value; }

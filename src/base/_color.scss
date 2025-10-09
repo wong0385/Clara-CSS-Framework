@@ -1,7 +1,7 @@
 @use 'sass:map';
 @use '../variables' as var;
 
-// Text color utilities
+// text color
 @each $name, $color in var.$colors {
   .text-#{$name} {
     color: $color;
@@ -11,7 +11,7 @@
 .text-white { color: #ffffff; }
 .text-black { color: #000000; }
 
-// Background color utilities
+// background color 
 @each $name, $color in var.$colors {
   .bg-#{$name} {
     background-color: $color;

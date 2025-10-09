@@ -1,0 +1,33 @@
+@use '../variables/colors' as colors;
+@use '../variables/spacing' as spacing;
+@use '../variables/border' as border;
+@use '../variables/typography' as typography;
+@use '../variables/sizing' as sizing;
+
+// ul style
+ul {
+  margin: spacing.$spacing-lg 0;
+  padding-left: spacing.$spacing-lg;
+  font-family: typography.$font-family-base;
+  font-size: sizing.$font-size-base;
+  line-height: typography.$line-height-relaxed;
+  color: colors.$text-color;
+  list-style-type: circle;
+}
+
+// ol styles
+ol {
+  margin: spacing.$spacing-lg 0;
+  padding-left: spacing.$spacing-lg;
+  font-family: typography.$font-family-base;
+  font-size: sizing.$font-size-base;
+  line-height: typography.$line-height-relaxed;
+  color: colors.$text-color;
+  list-style-type: lower-roman;
+}
+
+// list items
+li {
+  margin-bottom: spacing.$spacing-md;
+  padding-left: spacing.$spacing-sm;
+}

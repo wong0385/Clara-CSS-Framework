@@ -1,7 +1,7 @@
 @use 'sass:map';
 @use '../variables' as var;
 
-// Headings - shared styles
+// heading in overall
 h1, h2, h3, h4, h5, h6 {
   font-family: var.$font-family-heading;
   line-height: var.$line-height-tight;
@@ -13,7 +13,7 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
-// Individual heading styles using maps
+// individual heading styles
 @each $heading, $size in var.$heading-sizes {
   #{$heading} {
     font-size: $size;
@@ -23,14 +23,14 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
-// Paragraphs
+// paragraphs
 p {
   margin-top: 0;
   margin-bottom: var.$spacing-md;
   line-height: var.$line-height-base;
 }
 
-// Links
+// links
 a {
   color: var.$primary-color;
   text-decoration: none;
@@ -47,7 +47,7 @@ a {
   }
 }
 
-// Text styles
+// text
 strong, b {
   font-weight: var.$font-weight-bold;
 }
@@ -60,11 +60,11 @@ small {
   font-size: var.$font-size-sm;
 }
 
-// Font family utilities
+// font family 
 .font-karla { font-family: var.$font-karla; }
 .font-lato { font-family: var.$font-lato; }
 
-// Font size utilities (uses sizing variables)
+// font size
 .text-xs { font-size: var.$font-size-xs; }
 .text-sm { font-size: var.$font-size-sm; }
 .text-md, .text-base { font-size: var.$font-size-md; }
@@ -73,29 +73,29 @@ small {
 .text-2xl { font-size: var.$font-size-2xl; }
 .text-3xl { font-size: var.$font-size-3xl; }
 
-// Font weight utilities
+// font weight
 .font-thin { font-weight: var.$font-weight-thin; }
 .font-light { font-weight: var.$font-weight-light; }
 .font-normal { font-weight: var.$font-weight-normal; }
 .font-bold { font-weight: var.$font-weight-bold; }
 .font-black { font-weight: var.$font-weight-black; }
 
-// Text alignment
+// text alignment
 .text-left { text-align: left; }
 .text-center { text-align: center; }
 .text-right { text-align: right; }
 .text-justify { text-align: justify; }
 
-// Text transform
+// text transform
 .uppercase { text-transform: uppercase; }
 .lowercase { text-transform: lowercase; }
 .capitalize { text-transform: capitalize; }
 
-// Line height
+// line height
 .leading-tight { line-height: var.$line-height-tight; }
 .leading-normal { line-height: var.$line-height-base; }
 .leading-relaxed { line-height: var.$line-height-relaxed; }
 
-// Text decoration
+// text decoration
 .underline { text-decoration: underline; }
 .no-underline { text-decoration: none; }

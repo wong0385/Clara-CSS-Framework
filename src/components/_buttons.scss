@@ -1,0 +1,96 @@
+@use '../variables/colors' as colors;
+@use '../variables/spacing' as spacing;
+@use '../variables/border' as border;
+@use '../variables/typography' as typography;
+@use '../variables/sizing' as sizing;
+
+// base button styles
+button,
+.btn {
+  display: inline-block;
+  margin: spacing.$spacing-sm;
+  padding: spacing.$spacing-md spacing.$spacing-xl;
+  background-color: colors.$primary-color;
+  color: colors.$background-color;
+  font-family: typography.$font-family-base;
+  font-size: sizing.$font-size-base;
+  font-weight: typography.$font-weight-bold;
+  line-height: typography.$line-height-base;
+  text-align: center;
+  text-decoration: none;
+  border: border.$border-width solid colors.$primary-color;
+  border-radius: border.$border-radius;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: colors.$dark-color;
+    border-color: colors.$dark-color;
+    color: colors.$background-color;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+
+  &:focus {
+    outline: border.$border-width-thick solid colors.$primary-color;
+    outline-offset: spacing.$spacing-xs;
+  }
+
+  &:disabled {
+    background-color: colors.$border-color;
+    border-color: colors.$border-color;
+    color: colors.$text-color;
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+}
+
+// secondary button style
+.btn-secondary {
+  background-color: colors.$background-color;
+  color: colors.$primary-color;
+  border-color: colors.$primary-color;
+
+  &:hover {
+    background-color: colors.$primary-color;
+    color: colors.$background-color;
+  }
+}
+
+// outlined button
+.btn-outline {
+  background-color: transparent;
+  color: colors.$primary-color;
+  border-color: colors.$primary-color;
+
+  &:hover {
+    background-color: colors.$primary-color;
+    color: colors.$background-color;
+  }
+}
+
+// button in different size
+.btn-lg {
+  padding: spacing.$spacing-lg spacing.$spacing-2xl;
+  font-size: sizing.$font-size-lg;
+}
+
+.btn-md {
+  padding: spacing.$spacing-lg spacing.$spacing-lg;
+  font-size: sizing.$font-size-md;
+}
+
+.btn-sm {
+  padding: spacing.$spacing-sm spacing.$spacing-md;
+  font-size: sizing.$font-size-sm;
+}
+
+// full width button
+.btn-block {
+  display: block;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}

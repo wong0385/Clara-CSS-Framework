@@ -1,8 +1,182 @@
-.button {
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+h2 {
+  padding: 1rem 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #252525;
+  caption-side: top;
+  text-align: left;
+}
+
+table {
+  width: 100%;
+  margin: 1.5rem 0;
+  background-color: #ffffff;
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #252525;
+  border: 2px solid #bebebe;
+  border-radius: 8px;
+}
+
+thead {
+  background-color: #c78c06;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+}
+
+thead th {
+  padding: 1rem 1.5rem;
+  border-bottom: 4px solid #bebebe;
+  font-family: "Karla", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+tbody tr {
+  border-bottom: 1px solid #bebebe;
+}
+
+tbody td {
+  padding: 1rem 1.5rem;
+  font-size: 18px;
+}
+
+blockquote {
+  margin: 2rem 0;
+  padding: 1.5rem 2rem;
+  padding-left: 2.5rem;
+  background-color: #ebe8e2;
+  border-left: 4px solid #c78c06;
+  font-family: "Lato", sans-serif;
+  font-size: 26px;
+  line-height: 1.8;
+  color: #252525;
+  font-style: italic;
+}
+
+blockquote p {
+  margin: 0;
+  margin-bottom: 1rem;
+}
+
+cite {
+  display: block;
+  margin-top: 1rem;
+  font-size: 14px;
+  font-style: normal;
+  color: #252525;
+  font-weight: 400;
+}
+
+ul {
+  margin: 1.5rem 0;
+  padding-left: 1.5rem;
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #252525;
+  list-style-type: circle;
+}
+
+ol {
+  margin: 1.5rem 0;
+  padding-left: 1.5rem;
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #252525;
+  list-style-type: lower-roman;
+}
+
+li {
+  margin-bottom: 1rem;
+  padding-left: 0.5rem;
+}
+
+button,
+.btn {
   display: inline-block;
-  padding: 0.5rem 1rem;
-  border-radius: 4px;
-  background: #c78c06;
-  color: #fff;
+  margin: 0.5rem;
+  padding: 1rem 2rem;
+  background-color: #c78c06;
+  color: #ffffff;
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: center;
   text-decoration: none;
+  border: 2px solid #c78c06;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover,
+.btn:hover {
+  background-color: #252525;
+  border-color: #252525;
+  color: #ffffff;
+}
+button:active,
+.btn:active {
+  transform: translateY(1px);
+}
+button:focus,
+.btn:focus {
+  outline: 4px solid #c78c06;
+  outline-offset: 0.25rem;
+}
+button:disabled,
+.btn:disabled {
+  background-color: #bebebe;
+  border-color: #bebebe;
+  color: #252525;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #c78c06;
+  border-color: #c78c06;
+}
+.btn-secondary:hover {
+  background-color: #c78c06;
+  color: #ffffff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #c78c06;
+  border-color: #c78c06;
+}
+.btn-outline:hover {
+  background-color: #c78c06;
+  color: #ffffff;
+}
+
+.btn-lg {
+  padding: 1.5rem 2.5rem;
+  font-size: 26px;
+}
+
+.btn-md {
+  padding: 1.5rem 1.5rem;
+  font-size: 18px;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 14px;
+}
+
+.btn-block {
+  display: block;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
 }/*# sourceMappingURL=index.css.map */
